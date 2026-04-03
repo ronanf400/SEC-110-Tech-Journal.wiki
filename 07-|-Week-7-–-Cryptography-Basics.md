@@ -31,3 +31,24 @@
 <img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/e960e5f4-a937-49d3-b95b-6371ac309785" />
 
 * Digital Signature: Ensure that a party cannot deny the sending of a message that they originated. A “virtual fingerprint” unique to a person or entity. Uses both Digital Certificates and Hashes.
+
+# How to encrypt/decrypt with GPG:
+1. `gpg --full-generate-key`
+* Choose 1 (RSA and RSA)  -> Press Enter
+* Key Size: 2049 -> Press Enter
+* Expiration: 0 (never expires) -> Press Enter
+* Confirm these configurations with y
+* Enter any name above 5 characters (Remember it!) -> Press Enter
+* Any email valid or invalid (e.g., [spongebob@gmail.com](mailto:spongebob@gmail.com)) -> Press Enter
+* Leave the comment blank  -> Press Enter
+* Confirm this info by entering O for Okay
+* A password prompt should appear. Choose a passphrase and remember it!
+2. `gpg --encrypt --recipient "NAME USED IN KEY GENERATION" file.txt`
+3. `gpg --output decrypted.txt --decrypt file.txt.gpg`
+
+# How to encrypt/decrypt with Mcyrpt:
+1. `sudo apt install mcrypt`
+2. `mcrypt --help` to verify installation
+3. `mcrypt file.txt`
+4. `sudo rm file.txt`
+5. `mcrypt -d file.txt.nc`
