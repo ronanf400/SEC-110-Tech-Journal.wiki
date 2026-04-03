@@ -48,16 +48,19 @@ Cryptography Basics:
 * Asymmetric encryption: Public/private key pairs
 * Hashing: One-way data integrity verification
 * Digital signatures: Proving authenticity and integrity
+
 Secure Network Protocols:
 * Replacing Insecure Protocols: 
   * HTTP → HTTPS (SSL/TLS encryption)
   * Telnet → SSH (Secure Shell)
   * FTP → SFTP/FTPS (Secure file transfer)
   * SMTP → SMTPS (Secure email)
+
 VPNs (Virtual Private Networks):
 * Site-to-site VPNs: Connecting office locations
 * Remote access VPNs: Secure connections for remote workers
 * Tunneling protocols: IPSec, L2TP, OpenVPN
+
 WiFi Security:
 * WEP weaknesses: Easily broken encryption
 * WPA/WPA2: Stronger wireless protection
